@@ -1,0 +1,80 @@
+﻿  main.cpp
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(22,48): warning C4554: '>>': check operator precedence for possible error; use parentheses to clarify precedence
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(22,111): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(64,55): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(78,109): warning C4244: '=': conversion from 'double' to 'char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(129,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(312,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(327,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(342,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(362,51): warning C4244: '=': conversion from 'DWORD' to 'char', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(371,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(386,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(401,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(416,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(422,43): warning C4554: '>>': check operator precedence for possible error; use parentheses to clarify precedence
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\sounds.h(431,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(12,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(42,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(59,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(73,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(79,10): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(89,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(109,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(120,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(140,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(152,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(171,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(201,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(214,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(227,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(249,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(267,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(285,24): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(316,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(340,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(366,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(384,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(401,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(416,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(427,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(439,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(453,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(467,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(469,24): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(510,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(557,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(581,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(598,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Users\jerem\source\repos\klondikebar\klondikebar\main.cpp(613,25): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  klondikebar.vcxproj -> C:\Users\jerem\source\repos\klondikebar\Debug\klondikebar.exe
